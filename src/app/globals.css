@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand: #ff6b2c;
+  --color-brand-dark: #e5551a;
+  --color-sun: #ffd23f;
+  --color-ink: #111111;
+  --color-cream: #fffaf5;
+  --color-soft: #fff1e8;
+  --font-sans: var(--font-inter), system-ui, "Segoe UI", Arial, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+.leaflet-container {
+  font-family: var(--font-sans);
+}
+
+.ru-pin {
+  background: var(--color-brand);
+  color: #fff;
+  border: 3px solid #fff;
+  border-radius: 9999px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.ru-pin.sel {
+  background: var(--color-ink);
+  transform: scale(1.25);
+}
+
+.ru-pin.empty {
+  background: #9ca3af;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
